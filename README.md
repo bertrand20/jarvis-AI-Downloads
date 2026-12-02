@@ -4,11 +4,9 @@ A voice-enabled Android assistant with AI chat and useful on-device actions.
 
 ## Download
 
-Open the **Releases** page to download the latest APK:
+Download the latest APK from the **[Releases page](https://github.com/bertrand20/jarvis-AI-Downloads/releases)**.
 
-https://github.com/bertrand20/jarvis-AI-Downloads/releases
-
-If no release is listed yet, the first APK release is still being prepared.
+The current release is **JARVIS AI V1.0.0**. Its APK is a debug build intended for testing, not a signed production release.
 
 ## Features
 
@@ -53,7 +51,7 @@ Report bugs using the GitHub Issues tab and include your Android version, device
 
 This repository distributes installable APK releases only. It does not contain the JARVIS application source code.
 
-The APK currently published may be a debug build until a signed production release is explicitly identified. A debug build is intended for testing, not as a final production distribution.
+The published APK is a debug build intended for testing. It has not yet been identified as a signed production release, and a successful CI build does not replace testing on physical Android devices.
 
 ## Licence
 
