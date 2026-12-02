@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bertrand20.github.io/jarvis-AI-Downloads/sitemap.xml
